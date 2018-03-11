@@ -1,4 +1,3 @@
-# Future plans to add to the project
-
+* ~~webpack for build tool~~
 * Jest testing
 * Continuous Integration
