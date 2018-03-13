@@ -1,3 +1,3 @@
 * ~~webpack for build tool~~
-* Jest testing
-* Continuous Integration
+* ~~Jest testing~~
+* ~~Continuous Integration~~
