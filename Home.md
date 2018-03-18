@@ -1,1 +1,1 @@
-Welcome to the block-gang wiki!
+Welcome to the 2Chains.js wiki 🏡
